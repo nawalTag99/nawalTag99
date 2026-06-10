@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Nawal Salama
 
 🎓 Information Engineering student at TUM Heilbronn  
-💻 Passionate about Software Engineering, Application Development, and Problem Solving  
+💻 Passionate about Software Engineering, Application Development, Problem Solving and travelling
 🌍 Sudanese student in Germany  
 🚀 Interested in Object-Oriented Programming, Data Structures, and AI-powered systems
 
@@ -14,8 +14,8 @@ I'm currently pursuing a B.Sc. in Information Engineering at Technische Universi
 I like working on projects ranging from game development and graph algorithms to multimodal AI systems. Currently, I'm expanding my skills in software engineering, APIs, and scalable system design.
 
 - 📚 Studying: Information Engineering @ TUM
-- 🎯 Focus: Java, Software Engineering, Data Structures
-- 🌱 Currently learning: APIs, advanced software architecture, and scalable applications
+- 🎯 Focus: Python, Java, AI/LLM Engineering, Data Structures
+- 🌱 Currently building: Hybrid RAG systems with vector & graph databases, while deepening my skills in software architecture and scalable system design
 - 👩‍🏫 Teaching Assistant for Introduction to Software Engineering
 - 🗣 Languages: Arabic (Native), English (C1), German (B2)
 
@@ -42,6 +42,21 @@ I like working on projects ranging from game development and graph algorithms to
 
 ## Featured Projects
 
+
+### 🛰 Multimodal RAG System for Space Procedures
+*currently working on*
+
+A hybrid Retrieval-Augmented Generation system for reliable search over mission-critical spacecraft and emergency procedures, designed to reduce LLM hallucinations.
+
+- Built a document processing & embedding pipeline using **LangChain**, **HuggingFace** (all-MiniLM-L6-v2), and **ChromaDB**
+- Designed a **knowledge graph** in Neo4j to model complex document structures and relationships
+- Implemented **multimodal data extraction** using Vision-LLMs to process OCR text, image descriptions, and entities from technical diagrams
+- Combined **semantic vector search** with **graph-based queries (Cypher)** for hybrid retrieval
+- Connected to LLMs via **REST APIs** (OpenAI-compatible) for structured JSON output generation
+- Applied **prompt engineering** for automated annotation of multimodal data
+
+---
+
 ### 🎮 Maze Runner — 2D Java Game
 A multi-level maze game developed with Java and libGDX following MVC architecture.
 
@@ -51,17 +66,6 @@ Features:
 - Dynamic HUD system
 - Object-oriented architecture
 - Modular game state management
-
----
-
-### 🛰 Multimodal Knowledge Graph RAG for Space Procedures
-Worked on extending knowledge graphs to include images and non-text data.
-
-Features:
-- OCR extraction pipeline
-- Multimodal LLM integration
-- Knowledge graph extensions
-- API-based workflow
 
 ---
 
@@ -93,4 +97,4 @@ Features:
 
 ---
 
-_"Learning by building and improving one project at a time."_ ✨
+_"Learning is achived by building."_ ✨
