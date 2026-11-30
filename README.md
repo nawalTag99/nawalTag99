@@ -16,6 +16,7 @@ B.Sc. Information Engineering student at TUM Campus Heilbronn. I build data and 
 ## Skills
 Python · C++ · Java · SQL · Verilog · LangChain · ChromaDB · Neo4j · OpenCV · Git
 
-Languages: Arabic (native), English (C2), German (C1)
+Languages: Arabic is my native language and I speak English fluently. My German is at B2 level,
+and I'm currently preparing for the C1 exam.
 
 Contact: nawalaltag@gmail.com
